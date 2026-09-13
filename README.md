@@ -4,10 +4,12 @@ Full stack, Bangkok. Everything else is at [oneli.dev](https://www.oneli.dev).
 
 ## Now
 
-- Building [SayKhan OS](https://www.oneli.dev), a clinic management platform.
-- Shipping [omarchy-nothing-buds](https://github.com/SaiAungMinKhant/omarchy-nothing-buds), an Omarchy bar widget that talks to Nothing and CMF earbuds over Bluetooth RFCOMM.
-- Working through the CodeCrafters shell in Rust.
+- [SayKhan OS](https://saykhanos.com), a clinic management platform, is being piloted at clinics.
+- [omarchy-nothing-buds](https://github.com/SaiAungMinKhant/omarchy-nothing-buds) started because I wanted ANC toggles in my bar. Contributions welcome, especially for buds I don't own.
+- Learning Go and Rust on the side, currently the CodeCrafters shell in Rust.
 
 ## Setup
 
-Arch Linux with [Omarchy](https://omarchy.org), Neovim on [kickstart](https://github.com/SaiAungMinKhant/kickstart.nvim), Claude Code in the terminal. Bun, TypeScript, React, Expo, Go for APIs.
+Desktop and laptop both on [Omarchy](https://omarchy.org). Zed, with Claude Code and Codex running in [T3 Code](https://github.com/pingdotgg/t3code).
+
+TypeScript and Bun day to day.
